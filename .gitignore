@@ -1,0 +1,97 @@
+# ===============================
+# Node
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===============================
+# Build Output
+# ===============================
+dist/
+build/
+.tmp/
+temp/
+
+# Vite cache
+.vite/
+vite.config.ts.timestamp-*
+vite.config.js.timestamp-*
+
+# ===============================
+# Environment Files
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# OS / Editor Files
+# ===============================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/
+.settings/
+*.code-workspace
+
+# JetBrains / WebStorm
+.idea/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+logs/
+*.gz
+
+# ===============================
+# Coverage / Testing
+# ===============================
+coverage/
+*.lcov
+
+# ===============================
+# Cache
+# ===============================
+.cache/
+.eslintcache
+*.tsbuildinfo
+*.tsbuildinfo.*
+*.swp
+*.swo
+*.tmp
+*.temp
+
+# ===============================
+# Optional Tools
+# ===============================
+
+# Firebase
+.firebase/
+
+# Supabase
+.supabase/
+
+# Docker
+docker-data/
+**/docker-compose.override.yml
+
+# Local SSL / Keys
+*.pem
+*.key
+*.cert
+
+# Upload Directories (if needed)
+uploads/
+public/uploads/
+
